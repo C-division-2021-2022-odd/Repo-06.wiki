@@ -1,4 +1,4 @@
-1.Question and Answer
+### ### ### ### ### 1.Question and Answer
 |SL NO| Question|Answer|Objective/function/constraint|
 |-----|---------|------|-----------------------------|
 |1|Can you design a pail stacking machine|Yes|objective|
@@ -22,7 +22,7 @@
 |19|it should warn if any problem in machine |ok sir|function |
 |20|it should be able to set boxes in one another |yeah sure | function |
 
-1.2 identifying client's objectives
+# 1.2 identifying client's objectives
 step 1 : Prepare a list of objectives.
 |Sl.NO|Objectives|
 |-----|----------|
@@ -35,11 +35,13 @@ step 1 : Prepare a list of objectives.
 |7|it should be rust free|
 |8|it should have lock system|
 
-# PROBLEM DEFINITION VERSION 1.1 :- 
+####  PROBLEM DEFINITION VERSION 1.1 :- 
 
 Design a pail stacking machine  which should be able to lift rectangle shape boxes and it should have baterry backup and should be safety for use and easily operatable  and it must be rust free and long durability and able to dismantle and resemble it and should have lock system . 
 
-1.2 identifying clients constraints. 
+# 1.2 identifying clients constraints.
+
+ 
 step 2: prepare list of constraints 
 
 |SI.no | constraints |
@@ -51,6 +53,12 @@ step 2: prepare list of constraints
 |5|the minimum weight should be below 5 kg|
 |6|it should have standard parts|
 |7|But cost increases by 500 more for standards parts|
+
+
+### PROBLEM DEFINITION VERSION 1.2 :- 
+It must should lift 10 boxes in one minute  and should be portable and it should be adjusted in 2ft x 2ft x 2ft ,and cost for this should be Rs 2000 and its weight should be less than 5 kg with with included standard parts .
+
+
 
 
 
