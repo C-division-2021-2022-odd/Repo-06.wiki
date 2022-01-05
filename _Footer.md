@@ -59,6 +59,7 @@ step 2: prepare list of constraints
 It must should lift 10 boxes in one minute  and should be portable and it should be adjusted in 2ft x 2ft x 2ft ,and cost for this should be Rs 2000 and its weight should be less than 5 kg with with included standard parts .
 
 # 1.3 identifying client's functions
+step 3: prepare a list of functions 
 |Sl.no|functions|
 |-----|---------|
 |1|it should be automatic|
