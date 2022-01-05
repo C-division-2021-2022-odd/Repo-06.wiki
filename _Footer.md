@@ -7,7 +7,7 @@
 |4|	my cost rate is 2000rs	|no,it can cost upto 4000rs	|		constraint|
 |5|	it should be portable|	ok .for sure|			constraint|
 |6|	the machine should be adjusted in 2m space	|ok it will be done.|			constraint|
-|7|	it should have backup generator	okay|	objective|		
+|7|	it should have backup generator|	okay|	objective|		
 |8|	the minimum weight should be below 20kg|	ok will try to make it	|		constraint|
 |9|	it should be automatic|	ok.	|	function|	
 |10|	safety for use!|	yes,it will be	|objective|		
