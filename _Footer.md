@@ -1,4 +1,4 @@
-### ### ### ### ### 1.Question and Answer
+# 1.Question and Answer
 |SL NO| Question|Answer|Objective/function/constraint|
 |-----|---------|------|-----------------------------|
 |1|Can you design a pail stacking machine|Yes|objective|
@@ -57,6 +57,17 @@ step 2: prepare list of constraints
 
 ### PROBLEM DEFINITION VERSION 1.2 :- 
 It must should lift 10 boxes in one minute  and should be portable and it should be adjusted in 2ft x 2ft x 2ft ,and cost for this should be Rs 2000 and its weight should be less than 5 kg with with included standard parts .
+
+# 1.3identifying clint's functions
+|Sl.no|functions|
+|-----|---------|
+|1|it should be automatic|
+|2|it should able detect damaged boxes|
+|3|it should warn if any problem in machine|
+|4|it should able detect damaged boxes|
+|5|it should be able to set boxes in one another|
+
+
 
 
 
