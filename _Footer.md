@@ -35,7 +35,22 @@ step 1 : Prepare a list of objectives.
 |7|it should be rust free|
 |8|it should have lock system|
 
-PROBLEM DEFINITION VERSION 1.1 :- 
-Will u able to design a pail stacking machine  which should be able to lift rectangle shape boxes and it should have baterry backup and should be safety for use and easily operatable  and it must be rust free and long durability and able to dismantle and resemble it and should have lock system .
+# PROBLEM DEFINITION VERSION 1.1 :- 
+
+Design a pail stacking machine  which should be able to lift rectangle shape boxes and it should have baterry backup and should be safety for use and easily operatable  and it must be rust free and long durability and able to dismantle and resemble it and should have lock system . 
+
+1.2 identifying clients constraints. 
+step 2: prepare list of constraints 
+
+|SI.no | constraints |
+|------|-------------|
+|1|can u make machine to lift 10 boxes in one minute|
+|2|my cost rate is 2000rs|
+|3|it should be portable|
+|4|the machine should be adjusted in 2ft x 2ft x 2ft space|
+|5|the minimum weight should be below 5 kg|
+|6|it should have standard parts|
+|7|But cost increases by 500 more for standards parts|
+
 
 
