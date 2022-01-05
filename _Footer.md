@@ -3,7 +3,7 @@
 |-----|---------|------|-----------------------------|
 |1|Can you design a pail stacking machine|Yes|objective|
 |2| I want to lift the rectangle shape boxes	|yes ,it can be done	|Objective|		
-|3|	can u make machine to lift 20boxes in one minute|	yes,what is your budget	|		constraint|
+|3|	can u make machine to lift 10 boxes in one minute|	yes,what is your budget	|		constraint|
 |4|	my cost rate is 2000rs	|no,it can cost upto 4000rs	|		constraint|
 |5|	it should be portable|	ok .for sure|			constraint|
 |6|	the machine should be adjusted in 2m space	|ok it will be done.|			constraint|
