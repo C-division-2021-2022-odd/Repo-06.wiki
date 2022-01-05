@@ -68,6 +68,10 @@ It must should lift 10 boxes in one minute  and should be portable and it should
 |5|it should be able to set boxes in one another|
 
 
+### PROBLEM DEFINITION VERSION 1.3 :-
+
+It should be automatic and able to detect damaged boxes and should warn if any problems  in machine  and able to set boxes in one another .
+
 
 
 
