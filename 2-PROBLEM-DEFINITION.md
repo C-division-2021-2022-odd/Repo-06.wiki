@@ -1,4 +1,5 @@
 problem definition
+1.2 identifying client's objectives
 |Sl.NO|Objectives|
 |-----|----------|
 |1|can you design a pail stacking machine|
