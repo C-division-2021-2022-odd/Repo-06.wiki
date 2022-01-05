@@ -23,6 +23,7 @@
 |20|it should be able to set boxes in one another |yeah sure | function |
 
 1.2 identifying client's objectives
+step 1 : Prepare a list of objectives.
 |Sl.NO|Objectives|
 |-----|----------|
 |1|can you design a pail stacking machine|
@@ -33,3 +34,8 @@
 |6|it should have high durability|
 |7|it should be rust free|
 |8|it should have lock system|
+
+PROBLEM DEFINITION VERSION 1.1 :- 
+Will u able to design a pail stacking machine  which should be able to lift rectangle shape boxes and it should have baterry backup and should be safety for use and easily operatable  and it must be rust free and long durability and able to dismantle and resemble it and should have lock system .
+
+
