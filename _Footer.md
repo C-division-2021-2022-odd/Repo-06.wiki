@@ -13,7 +13,7 @@
 |10|	safety for use!|	yes,it will be	|objective|		
 |11|	it should be easily operatable	|ok,will make it|	objective|		
 |12|	it should have standard parts |	ok |			constraint|
-|13|But cost increases by 500 more for standards parts|its ok .no problem|				
+|13|But cost increases by 500 more for standards parts|its ok .no problem|constraint				
 |14|	it should be Rust free|	ok will make it|	objective|		
 |15|	it should have high durability|	ok sure|	objective	|	
 |16|	it should be able to easily dismantle and resemble	|done |	objective|	
