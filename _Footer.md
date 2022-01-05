@@ -21,3 +21,15 @@
 |18| it should able detect damaged boxes| ok .we will make it|function|
 |19|it should warn if any problem in machine |ok sir|function |
 |20|it should be able to set boxes in one another |yeah sure | function |
+
+1.2 identifying client's objectives
+|Sl.NO|Objectives|
+|-----|----------|
+|1|can you design a pail stacking machine|
+|2|i want to lift the rectangle shape boxes|
+|3|it should have battery backup|
+|4|safety for use|
+|5|it should be Easily|
+|6|it should have high durability|
+|7|it should be rust free|
+|8|it should have lock system|
