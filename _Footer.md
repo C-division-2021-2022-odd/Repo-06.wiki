@@ -6,7 +6,7 @@
 |3|	can u make machine to lift 10 boxes in one minute|	yes,what is your budget	|		constraint|
 |4|	my cost rate is 2000rs	|no,it can cost upto 4000rs	|		constraint|
 |5|	it should be portable|	ok .for sure|			constraint|
-|6|	the machine should be adjusted in 2m x 2m x 2m  space	|ok it will be done.|			constraint|
+|6|	the machine should be adjusted in 2ft x 2ft x 2ft space	|ok it will be done.|			constraint|
 |7|	it should have battery backup|	okay|	objective|		
 |8|	the minimum weight should be below 5 kg|	ok will try to make it	|		constraint|
 |9|	it should be automatic|	ok.	|	function|	
@@ -18,3 +18,6 @@
 |15|	it should have high durability|	ok sure|	objective	|	
 |16|	it should be able to easily dismantle and resemble	|done |	objective|	
 |17|	it must have lock system |will try to make it |objective|
+|18| it should able detect damaged boxes| ok .we will make it|function|
+|19|it should warn if any problem in machine |ok sir|function |
+|20|it should be able to set boxes in one another |yeah sure | function |
