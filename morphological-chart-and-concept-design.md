@@ -13,4 +13,4 @@
 
 |sl.no|subfunctions|mean 1|mean 2|mean 3|mean 4|
 |-----|------------|------|------|------|------|
-  
+|1|machine gets starts| 
