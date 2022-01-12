@@ -18,5 +18,6 @@
 |3|movement of boxes|![s-l400](https://user-images.githubusercontent.com/96572155/149198563-3f8570e6-32b2-4a3a-a7d3-4dd84062e328.jpg)|![quarry-application-quicklinks](https://user-images.githubusercontent.com/96572155/149198532-881b5229-2d00-4a37-83a2-25b51974bf2e.png)|![modular-plastic-belt-500x500](https://user-images.githubusercontent.com/96572155/149199788-0c8da2cc-6375-4fbc-9300-0a595265a69b.jpg)
 5/149198563-3f8570e6-32b2-4a3a-a7d3-4dd84062e328.jpg)|![automatic-hand-for-conveyor-and-robotic-picture-id1067756162](https://user-images.githubusercontent.com/96572155/149199679-4450a391-1b3f-4a95-ab6d-ef8bc159b485.jpg)|
 |4|stacking of boxes|![economichandstacker3](https://user-images.githubusercontent.com/96572155/149200696-3a0a699a-da71-4936-9beb-1ea6723c124d.jpg)
-5-b7f2-3257d1674a92.jpg)|
+5-b7f2-3257d1674a92.jpg)|![2500-kg-pallet-truck](https://user-images.githubusercontent.com/96572155/149200663-8157af1a-8143-40fc-b9a9-12cca3ba9966.jpg)
+-da207909-15c5-4074-b1c4-b59d0de78309.jpg)|
 
