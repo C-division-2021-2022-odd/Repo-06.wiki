@@ -1,0 +1,10 @@
+# 4.1 Assign weights to the objectives
+|Sl No|Objectives|Weights|
+|-----|----------|-------|
+|1|safety|5|
+|2|ease for use|2|
+|3|portability|3|
+|4|use of standard parts|9|
+|5|cost|8|
+
+# 4.2 PUGH Chart
