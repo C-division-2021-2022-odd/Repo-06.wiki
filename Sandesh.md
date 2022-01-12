@@ -1,5 +1,0 @@
-|SL.no|projects/ideas|functions/working|components|mechanism/principle|link/site|team number roll no and name|
-|-----|--------------|-----------------|----------|-------------------|---------|----------------------------|
-|1|pail stacking machine|the machine is efficient in assembling the products in short interval of time|intermediate conveyor,boom luffing arrangement,slewing arrangement|the raising and lowering of the hinged bascle system amd controlling it in operation,isachieved by a hydraulic system with two hydraulic cylinder|https://youtu.be/5phffTgV5DI|team no 6 sandesh limaye (337)|
-|2|automatic stacking machine|transporting coal in bulk in short interval of time|long travel mechanism,slip clutch,rotary cam limits switch|the intermediate conveyor shall travel on the same rail as those of machine.after receiving materail from tripper converyor through vibro feeder it transfer the materail to central chute during stacking operations.|https://coalhandlingplants.com/stacker-reclaimer|team no 6 sandesh limaye (337)|
-
