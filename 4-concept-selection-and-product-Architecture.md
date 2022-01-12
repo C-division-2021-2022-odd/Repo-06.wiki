@@ -7,4 +7,11 @@
 |4|use of standard parts|9|
 |5|cost|8|
 
-# 4.2 PUGH Chart
+
+### 4.5 subsystem list
+
+|sl.no|subsystem|
+|-----|---------|
+|1|indication|
+|2|pailing of boxes|
+|3|controling|
