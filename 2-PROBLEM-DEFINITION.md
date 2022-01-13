@@ -4,7 +4,7 @@
 |1|can you design me a pail stacking|yes|objective|
 |2|i want to lift to  rectangular shape boxes|yes|objective|
 |3|can you make machine to lift 20 in an minute|yes what is budget|constraint|
-|4|2000rs|no it can cost upto 4000|constraint|
+|4|our cost for this is 2000rs|no it can cost upto 4000|constraint|
 |5|it should be portable|will try|constraint|
 |6|the machine should be adjusted in 2*2*2 |ok it will be done|constraint|
 |7| it should have backup generatora| ok | objective|
