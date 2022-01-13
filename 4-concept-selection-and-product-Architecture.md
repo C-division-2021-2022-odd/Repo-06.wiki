@@ -1,11 +1,11 @@
 # 4.1 Assign weights to the objectives
 |Sl No|Objectives|Weights|
 |-----|----------|-------|
-|1|safety|5|
-|2|ease for use|2|
-|3|portability|3|
-|4|use of standard parts|9|
-|5|cost|8|
+|1|safety|2|
+|2|ease for use|5|
+|3|portability|7|
+|4|use of standard parts|8|
+|5|cost|3|
 # 4.2 Pugh chart
 ![IMG-20220113-WA0016](https://user-images.githubusercontent.com/96572155/149282819-703ac291-d810-441b-a56a-62a53dd642dd.jpg)
 
