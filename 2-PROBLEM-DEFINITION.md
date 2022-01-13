@@ -1,23 +1,21 @@
 ### question and answers
 |sl.no|questions |answers|objective\function\constraint|
 |-----|----------|-------|-----------------------------|
-|1|can you design me a pail stacking|yes|objective|
-|2|i want to lift to  rectangular shape boxes|yes|objective|
-|3|can you make machine to lift 20 in an minute|yes what is budget|constraint|
-|4|our cost for this is 2000rs|no it can cost upto 4000|constraint|
-|5|it should be portable|will try|constraint|
-|6|the machine should be adjusted in 2*2*2 |ok it will be done|constraint|
-|7| it should have backup generator| ok | objective|
-|8|the minimum weight should be below 5kg|ok|constraint|
-|9|it should be automatic |ok|function|
-|10| safety for use|yes |objective\
-|11|should be easily operatable| ok |objective|
-|12| it should have standard parts|ok cost will increase|constraint|
-|13|it must be rust free|ok | objective|
-|14|it must have have high durability|ok| objective|
-|15|it must easily dismantle|ok |function|
-|16|it must have lock system|ok|function|
-  
+|1|Design me a pail stacking|yes|objective|
+|2|It should  lift  boxes|yes|objective|
+|3|Able to lift 10 boxes in 1 minute|yes what is budget|constraint|
+|4|Our budget 2000rs|no it can cost upto 4000|constraint|
+|5|Portable|will try|constraint|
+|6|Size of machine 2x2x2 |ok it will be done|constraint|
+|7| It must have lock system|ok|function|
+|8|Minimum weight should be below 2kg|ok|constraint|
+|9|Should be automatic |ok|function|
+|10| Safety for use|yes |objective\
+|11|Easily operatable| ok |objective|
+|12| Should have standard parts|ok cost will increase|constraint|
+|13| Must have high durability|ok| objective|
+|14|Easily dismantle and resemble |ok |function|
+
 
   
 
@@ -25,17 +23,17 @@
 ### 1.1 identifying clints objective
 |sl no|objective|
 |-----|---------|
-|1|can you design me a pail stacking|yes|objective|
-|2|i want to lift to  rectangular shape boxes|yes|objective|
-|3| it should have backup generatora| ok | objective|
-|4| safety for use|yes |objective|
-|5|should be easily operatable| ok |objective|
-|6|it must be rust free|ok | objective|
-|7|it must have have high durability|ok| objective|
+|1|Design  a pail stacking|objective|
+|2|Able to lift  boxes|objective|
+|3| Must have have high durability|ok| objective|
+|4| Safety for use|yes |objective|
+|5|Easily operatable| ok |objective|
+
+
 
 ### problem definition 
 Design a pail stacking machine and it should lift boxes and it should have backup battery generator and safety for use
-and it should be easily operatable and must be rust free and it must have high durability 
+and it should be easily operatable and must be rust free and it must have high durability And able to dismantel and resemble it.and it should have a lock system.
 
    
 
@@ -43,15 +41,15 @@ and it should be easily operatable and must be rust free and it must have high d
 ### 1.2 identifying constraint
 |sl.no|questions |constraint|
 |-----|----------|----------|
-|1|can you make machine to lift 20 in an minute|yes what is budget|constraint|
-|2|2000rs|no it can cost upto 4000|constraint|
-|3|it should be portable|will try|constraint|
-|4|the machine should be adjusted in 2*2*2 |ok it will be done|constraint|
-|5|the minimum weight should be below 5kg|ok|constraint|
-|6| it should have standard parts|ok cost will increase|constraint| 
+|1|Able to  lift 10 boxes in 1 minute|constraint|
+|2|Budget is 2000rs|constraint|
+|3|Portable|constraint|
+|4|Size of machine is 2x2x2|constraint|
+|5|Minimum weight should be below 2kg|constraint|
+|6|  Should have standard parts|constraint| 
 
 ### problem defination:
-It should lift 10 boxes in one minute and should be portable and our cost is 2000 rupees and machine should adjust in 2x2x2x and weight should be below 5 kg and should contain standard parts
+It should lift 10 boxes in one minute and should be portable and our cost is 2000 rupees and machine should adjust in 2x2x2x and weight should be below 2 kg and should contain standard parts
   
 
 
@@ -59,12 +57,12 @@ It should lift 10 boxes in one minute and should be portable and our cost is 200
 
 |sl.no |function|
 |------|--------|
-|1|it should be automatic |function||
-|2|it must easily dismantle|function|
-|3|it must have lock system|function|
+|1|It should be automatic |function||
+|2|It must easily dismantle  and resemble |function|
+|3|It must have lock system|function|
 
 ### problem defination
-It should be automatic and be able to dismantle it easily and must also have lock system.
+It should be automatic and able detect damaged boxes and it should warn if any problem in machine and able to set  boxes in one another.it should complete its work in given specific time. 
   
 
 
