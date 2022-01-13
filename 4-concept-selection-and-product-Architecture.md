@@ -7,7 +7,16 @@
 |4|use of standard parts|8|
 |5|cost|3|
 # 4.2 Pugh chart
-![IMG-20220113-WA0016](https://user-images.githubusercontent.com/96572155/149282819-703ac291-d810-441b-a56a-62a53dd642dd.jpg)
+| Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
+|-------------------|---------|----------|----------|----------|----------|
+|Safety|2|Datum| - | + | + |
+|Ease of use|5|Datum|--|++|-|
+|Portability|7|Datum|+|-|--|
+|Use of standard parts|8|Datum|+|+|+|
+|Cost|3|Datum|-|+|+|
+|Score(+)| |0|15|23|13|
+|Score(-)| |0|-15|-7|-19|
+|Total|||0|16|6|
 
 
 
