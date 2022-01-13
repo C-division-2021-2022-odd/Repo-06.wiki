@@ -6,6 +6,9 @@
 |3|portability|3|
 |4|use of standard parts|9|
 |5|cost|8|
+# 4.2 Pugh chart
+![IMG-20220113-WA0016](https://user-images.githubusercontent.com/96572155/149282819-703ac291-d810-441b-a56a-62a53dd642dd.jpg)
+
 
 
 ### 4.3 justification for the scores given
@@ -32,6 +35,26 @@
 |   |   |portability|-7|it is heavy machine cant be moved|
 |   |   |use of standard parts |8|the parts can be replaced esaily|
 |  |   | cost|3|it might not fit in our budget|
+
+### Selected Design
+
+Design 1
+
+![Design 1](https://user-images.githubusercontent.com/96572155/149282853-cb039a1c-f983-4441-a520-dc3a103482dc.jpg)
+
+Design 2
+
+![Design 2](https://user-images.githubusercontent.com/96572155/149282882-65985716-735d-445a-a475-3d64e0610246.jpg)
+
+Design 3
+
+![Design 3](https://user-images.githubusercontent.com/96572155/149282904-ab5c3e10-fc45-46bc-84b7-8493654718ac.jpg)
+
+Design 4
+
+
+
+![Design 4](https://user-images.githubusercontent.com/96572155/149282950-8407e725-cd88-4859-9439-8362555a15bc.jpg)
 
 
 ### 4.5 subsystem list
