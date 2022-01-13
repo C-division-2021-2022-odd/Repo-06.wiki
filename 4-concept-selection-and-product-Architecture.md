@@ -36,7 +36,7 @@
 |   |   |use of standard parts |8|the parts can be replaced esaily|
 |  |   | cost|3|it might not fit in our budget|
 
-### Selected Design
+###4.4 Selected Design
 
 Design 3
 
