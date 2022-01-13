@@ -8,9 +8,6 @@
 |5|cost|8|
 
 
-# 4.2 Pugh Chart
-![IMG-20220113-WA0016](https://user-images.githubusercontent.com/96572155/149277024-c56a2f99-f7e5-4e85-84e8-3d9af4412a1a.jpg)
-
 ### 4.5 subsystem list
 
 |sl.no|subsystem|
@@ -19,30 +16,27 @@
 |2|pailing of boxes|
 |3|controling|
 
-
-
 ### 4.3 justification for the scores given
 
-|sl.no|design name|
-
-
-###  Selected Design
-
-Design 1 
-
-![Design 1](https://user-images.githubusercontent.com/96572155/149277402-444c2991-5185-4b9a-a58d-9d112ec7fe50.jpg)
-
-Design 2
-
-
-![Design 2](https://user-images.githubusercontent.com/96572155/149277473-ea37522a-352d-44e4-bc62-14c6c4c5535e.jpg)
-
-Design 3
-
-
-![Design 3](https://user-images.githubusercontent.com/96572155/149277497-da1394fe-98ac-4a29-8513-575406ffbbf1.jpg)
-
-Design 4
-
-
-![Design 4](https://user-images.githubusercontent.com/96572155/149277534-05177814-cf0c-48f6-8da7-5abe45ebb500.jpg)
+|sl.no|design name|objective|score alloted|justification for the given scores|
+|-----|-----------|---------|-------------|----------------------------------|
+|  1  |paper stacking machine|safety for use|datum|-----|
+|    |     |ease of use|datum|-------|
+|  |  |portability|datum|-------|
+|  |   |use of standard parts|datum|----|
+|  |   |cost|datum|------|
+|2|box stacking machine|safety for use|-2|because of vaccum lifting it might be dangerous to children|
+|  | |ease of use|-10|it is not easy for use because machine is very complex in design to handle it|
+|  |  |portability|7|it might be heavy to lift machine from one place to other|
+|  |  |use of standard parts |8|some parts may be repaced and some may not|
+|  |  |cost|it will cross our budget|
+|3 |automatic stacking machine|safety for use|2|there are no such heavy machines which can cause harm|
+|  |     |ease of use |10|it can opertable easily by anyone|
+|  |     |portability|-7|has it consists of heavy machines it is thought for movement|
+|  |    |use of standard parts|8|parts can be easily replaceable|
+|  |    |cost|3|it can be fit in our budget|
+|4|pail stacking machine|safety for use|2|it might be safe or not|
+|  |    |ease of use|-5|it is very complicated to operate|
+|   |   |portability|-7|it is heavy machine cant be moved|
+|   |   |use of standard parts |8|the parts can be replaced esaily|
+|  |   | cost|3|it might not fit in our budget|
