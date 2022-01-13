@@ -38,23 +38,10 @@
 
 ### Selected Design
 
-Design 1
-
-![Design 1](https://user-images.githubusercontent.com/96572155/149282853-cb039a1c-f983-4441-a520-dc3a103482dc.jpg)
-
-Design 2
-
-![Design 2](https://user-images.githubusercontent.com/96572155/149282882-65985716-735d-445a-a475-3d64e0610246.jpg)
-
 Design 3
 
 ![Design 3](https://user-images.githubusercontent.com/96572155/149282904-ab5c3e10-fc45-46bc-84b7-8493654718ac.jpg)
 
-Design 4
-
-
-
-![Design 4](https://user-images.githubusercontent.com/96572155/149282950-8407e725-cd88-4859-9439-8362555a15bc.jpg)
 
 
 ### 4.5 subsystem list
