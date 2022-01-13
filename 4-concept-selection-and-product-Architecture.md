@@ -62,3 +62,30 @@ Design 3
 |2|pailing of boxes|
 |3|controling|
 
+
+
+
+
+
+### 4.6 interaction details
+
+|user input section-indication|pattern selection|direction and speed section|
+|------------------|-----------------|---------------------------|
+|spatial|-|-|
+|data|+|+|
+|material|-|-|
+
+
+|user input-pailing of boxes|pattern selection|direction and speed section|
+|---------------------------|-----------------|---------------------------|
+|spatial|+|+|
+|data|-|-|
+|material|-|-|
+
+
+
+|user input-control|pattern selection|direction and speed section|
+|------------------|-----------------|---------------------------|
+|spatial|-|-|
+|data|+|+|
+|material|-|-|
