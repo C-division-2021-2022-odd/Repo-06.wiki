@@ -8,14 +8,6 @@
 |5|cost|8|
 
 
-### 4.5 subsystem list
-
-|sl.no|subsystem|
-|-----|---------|
-|1|indication|
-|2|pailing of boxes|
-|3|controling|
-
 ### 4.3 justification for the scores given
 
 |sl.no|design name|objective|score alloted|justification for the given scores|
@@ -40,3 +32,13 @@
 |   |   |portability|-7|it is heavy machine cant be moved|
 |   |   |use of standard parts |8|the parts can be replaced esaily|
 |  |   | cost|3|it might not fit in our budget|
+
+
+### 4.5 subsystem list
+
+|sl.no|subsystem|
+|-----|---------|
+|1|indication|
+|2|pailing of boxes|
+|3|controling|
+
