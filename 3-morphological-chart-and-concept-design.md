@@ -20,6 +20,27 @@
 |5|Holding the boxes|![t-bolt-500x500](https://user-images.githubusercontent.com/96572155/149274652-f499ec9a-61f0-4a0f-9841-2cc9ce121ac0.jpg)|![Automatic-Ingot-Tongs-1-15-Ton-Capacity-Ingot-Tong](https://user-images.githubusercontent.com/96572155/149273858-20018cb1-8768-427e-9dda-f5d412480f9b.jpg)|![clamps-500x500](https://user-images.githubusercontent.com/96572155/149273839-333debfa-c890-46f8-9423-710f663b6937.jpg)|![s-l300](https://user-images.githubusercontent.com/96572155/149275187-ab0bc930-64f8-44b6-b5d5-de37e00b8ee1.jpg)|
 |6|Storing the boxes|![tall-open-cardbox-box-isolated-picture-id171343113](https://user-images.githubusercontent.com/96572155/149275837-b82223b1-21bb-4f47-b610-3e9eec6f0237.jpg)|![Store-Room-Door-Vastu](https://user-images.githubusercontent.com/96572155/149275812-6acdce7d-4734-4f98-878b-45fdde9f6100.jpg)|![contenitori-euro-box-light](https://user-images.githubusercontent.com/96572155/149276028-caadedc4-9a09-4bcf-b274-c4b2e707badb.jpg)|![21s84L3qgJL _SX355_](https://user-images.githubusercontent.com/96572155/149276044-9e3c2fa6-4708-4030-bd16-70c5c7f23131.jpg)|
 
+## Designs
+
+Design 1
+
+
+![Design 1](https://user-images.githubusercontent.com/96572155/149282853-cb039a1c-f983-4441-a520-dc3a103482dc.jpg)
+
+Design 2
+
+![Design 2](https://user-images.githubusercontent.com/96572155/149282882-65985716-735d-445a-a475-3d64e0610246.jpg)
+
+Design 3
+
+![Design 3](https://user-images.githubusercontent.com/96572155/149282904-ab5c3e10-fc45-46bc-84b7-8493654718ac.jpg)
+
+Design 4
+
+
+
+![Design 4](https://user-images.githubusercontent.com/96572155/149282950-8407e725-cd88-4859-9439-8362555a15bc.jpg)
+
 
 
 
