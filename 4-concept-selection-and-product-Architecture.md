@@ -71,16 +71,16 @@ Design 3
 
 |user input section-indication|pattern selection|direction and speed section|
 |------------------|-----------------|---------------------------|
-|spatial|-|-|
-|data|+|+|
-|material|-|-|
+|spatial|no|no|
+|data|yes|yes|
+|material|no|no|
 
 
 |user input-pailing of boxes|pattern selection|direction and speed section|
 |---------------------------|-----------------|---------------------------|
-|spatial|+|+|
-|data|-|-|
-|material|-|-|
+|spatial|yes|yes|
+|data|no|no|
+|material|no|no|
 
 
 
