@@ -25,7 +25,8 @@
 Design 1
 
 
-![Design 1](https://user-images.githubusercontent.com/96572155/149282853-cb039a1c-f983-4441-a520-dc3a103482dc.jpg)
+![IMG-20220113-WA0022](https://user-images.githubusercontent.com/96572155/149308980-bf8b8b54-c881-44ab-b8f6-424338f22d91.jpg)
+
 
 Design 2
 
@@ -33,7 +34,8 @@ Design 2
 
 Design 3
 
-![Design 3](https://user-images.githubusercontent.com/96572155/149282904-ab5c3e10-fc45-46bc-84b7-8493654718ac.jpg)
+![IMG-20220113-WA0021](https://user-images.githubusercontent.com/96572155/149309037-0bbc7bdd-05e4-463e-898d-896e7bac401c.jpg)
+
 
 Design 4
 
