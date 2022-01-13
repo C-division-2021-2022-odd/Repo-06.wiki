@@ -86,6 +86,6 @@ Design 3
 
 |user input-control|pattern selection|direction and speed section|
 |------------------|-----------------|---------------------------|
-|spatial|-|-|
-|data|+|+|
-|material|-|-|
+|spatial|no|no|
+|data|yes|yes|
+|material|no|no|
