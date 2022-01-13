@@ -1,10 +1,10 @@
 ### question and answers
 |sl.no|questions |answers|objective\function\constraint|
 |-----|----------|-------|-----------------------------|
-|1|Design me a pail stacking|yes|objective|
+|1|Design  a pail stacking machine|yes|objective|
 |2|It should  lift  boxes|yes|objective|
 |3|Able to lift 10 boxes in 1 minute|yes what is budget|constraint|
-|4|Our budget 2000rs|no it can cost upto 4000|constraint|
+|4|Our budget is 2000rs|no it can cost upto 4000|constraint|
 |5|Portable|will try|constraint|
 |6|Size of machine 2x2x2 |ok it will be done|constraint|
 |7| It must have lock system|ok|function|
