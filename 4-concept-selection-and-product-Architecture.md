@@ -49,7 +49,8 @@
 
 Design 3
 
-![Design 3](https://user-images.githubusercontent.com/96572155/149282904-ab5c3e10-fc45-46bc-84b7-8493654718ac.jpg)
+
+![IMG-20220113-WA0021](https://user-images.githubusercontent.com/96572155/149309037-0bbc7bdd-05e4-463e-898d-896e7bac401c.jpg)
 
 
 
