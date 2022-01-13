@@ -34,6 +34,8 @@
 |7|it must have have high durability|ok| objective|
 
 ### problem definition 
+Design a pail stacking machine and it should lift boxes and it should have backup battery generator and safety for use
+and it should be easily operatable and must be rust free and it must have high durability 
 
    
 
@@ -49,6 +51,7 @@
 |6| it should have standard parts|ok cost will increase|constraint| 
 
 ### problem defination:
+It should lift 10 boxes in one minute and should be portable and our cost is 2000 rupees and machine should adjust in 2x2x2x and weight should be below 5 kg and should contain standard parts
   
 
 
@@ -61,6 +64,7 @@
 |3|it must have lock system|function|
 
 ### problem defination
+It should be automatic and be able to dismantle it easily and must also have lock system.
   
 
 
