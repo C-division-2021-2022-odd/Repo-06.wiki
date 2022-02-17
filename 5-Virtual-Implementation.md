@@ -15,3 +15,6 @@ Motor
 
 ## lifting
 
+## circuit drawing
+![circuit drawing (2)](https://user-images.githubusercontent.com/96572236/154427765-f212b7d8-d490-45f8-9905-175fd96e122f.jpeg)
+
