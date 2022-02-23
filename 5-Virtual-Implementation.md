@@ -10,7 +10,8 @@ Motor
 ![Screenshot (81)](https://user-images.githubusercontent.com/96572236/154423966-77a0fd38-89a9-4109-8196-1c4d3fd59565.png)
 
 ## convery belt
-![Screenshot (83)](https://user-images.githubusercontent.com/96572236/154424278-14bc2ea0-b543-4932-b5f2-4be2b359b8a5.png)
+
+![Screenshot (86)](https://user-images.githubusercontent.com/96572236/155337799-32e1e226-04a0-4505-a06c-27a23e227cd1.png)
 
 
 ## lifting
