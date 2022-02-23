@@ -7,7 +7,8 @@
 
 ## 1.2
 Motor
-![Screenshot (81)](https://user-images.githubusercontent.com/96572236/154423966-77a0fd38-89a9-4109-8196-1c4d3fd59565.png)
+
+![Screenshot (88)](https://user-images.githubusercontent.com/96572236/155338248-f053a6d1-8f58-4eb7-8915-dfc6a5ffd571.png)
 
 ## convery belt
 
@@ -17,5 +18,6 @@ Motor
 ## lifting
 
 ## circuit drawing
-![circuit drawing (2)](https://user-images.githubusercontent.com/96572236/154427765-f212b7d8-d490-45f8-9905-175fd96e122f.jpeg)
+DC MOTOR
+![Screenshot (90)](https://user-images.githubusercontent.com/96572236/155339113-7bed7fcc-82b7-4ad9-b7fc-ed4a578a7db5.png)
 
