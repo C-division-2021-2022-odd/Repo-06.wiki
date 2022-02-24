@@ -2,7 +2,7 @@
 |Sl.no|sub system name|name of the student|
 |-----|---------------|-------------------|
 |1|motor|hage bompung ,krishna|
-|2|convery|sandesh|
+|2|conveyor|sandesh|
 |3|Lifting|suraj|
 
 ## 1.2
