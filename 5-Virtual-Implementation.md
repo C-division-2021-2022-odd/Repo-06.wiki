@@ -25,7 +25,7 @@
 
 ## circuit drawing
 
-![Screenshot (90)](https://user-images.githubusercontent.com/96572236/155480585-ec3a7ae1-5872-40ec-b8f1-eea052b815e2.png)
+
 
 ![Screenshot (92)](https://user-images.githubusercontent.com/96572236/155480806-3384b2ef-7b61-439a-9482-606acb5e735f.png)
 
