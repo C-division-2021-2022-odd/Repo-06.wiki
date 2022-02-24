@@ -19,8 +19,9 @@
 
 
 ## Flow chart
+![Screenshot (94)](https://user-images.githubusercontent.com/96572236/155502807-4efd8247-88f4-4aeb-89f4-0e4438931d4a.png)
 
-![Screenshot (95)](https://user-images.githubusercontent.com/96572236/155502408-7e61806d-0141-458e-898d-454e413d785b.png)
+
 
 ## circuit drawing
 
