@@ -5,13 +5,12 @@
 |2|conveyor|sandesh|
 |3|Lifting|suraj|
 
-## 1.2
-## Motor
-![Screenshot (88)](https://user-images.githubusercontent.com/96572236/155480237-22e95607-4c64-47f0-ad0e-cba6c2dec6a1.png)
+
 
 
 ## conveyor  belt
-![Screenshot (86)](https://user-images.githubusercontent.com/96572236/155480320-9b7a6ada-db38-4e5d-b844-078fc3d8e610.png)
+![Screenshot (101)](https://user-images.githubusercontent.com/96572236/156795383-d5c53293-c989-4901-b63f-40a812fd468b.png)
+
 
 
 
@@ -25,8 +24,8 @@
 
 
 ## circuit drawing
+![circuit drawing](https://user-images.githubusercontent.com/96572236/156795939-d9007d4d-9563-4394-83ce-a8be1b78d631.jpeg)
 
 
 
-![Screenshot (92)](https://user-images.githubusercontent.com/96572236/155480806-3384b2ef-7b61-439a-9482-606acb5e735f.png)
 
