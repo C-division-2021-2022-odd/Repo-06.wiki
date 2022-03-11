@@ -9,8 +9,9 @@
 
 
 ## conveyor  belt
+![Screenshot (116)](https://user-images.githubusercontent.com/96572236/157852280-ba01af3a-de6e-4a1e-bf73-11c496ca60d0.png)
 
-![Screenshot (105)](https://user-images.githubusercontent.com/96572236/156878009-393dc88d-99e4-4361-a3d1-1991e0c21c75.png)
+
 
 
 
