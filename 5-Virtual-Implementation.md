@@ -18,7 +18,8 @@
 
 
 
-## lifting
+## Final Assembly
+![Screenshot (120)](https://user-images.githubusercontent.com/96572236/158011080-59c9ea90-86e1-4edf-9cbb-60ae801c321e.png)
 
 
 ## Flow chart
