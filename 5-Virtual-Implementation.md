@@ -37,5 +37,15 @@
 ![circuit drawing](https://user-images.githubusercontent.com/96572236/156795939-d9007d4d-9563-4394-83ce-a8be1b78d631.jpeg)
 
 ### motor sizing
+T1=M*F*r
+ =0.3*(4*10^-2)*2
+ =0.3*0.04*2
+ =0.024
+
+T(total)=T1*FOS
+        =T1*1.5
+        =0.024*1.5
+        =0.027 kg
+
 
 
