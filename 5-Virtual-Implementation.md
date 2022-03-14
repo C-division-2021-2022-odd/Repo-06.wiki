@@ -19,7 +19,8 @@
 
 
 ## Final Assembly
-![Screenshot (120)](https://user-images.githubusercontent.com/96572236/158011080-59c9ea90-86e1-4edf-9cbb-60ae801c321e.png)
+![Screenshot (122)](https://user-images.githubusercontent.com/96572236/158182831-4a846660-c037-4c72-9227-577d2eba49e0.png)
+
 
 
 ## Flow chart
