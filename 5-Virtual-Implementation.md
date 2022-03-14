@@ -19,7 +19,8 @@
 
 
 ## Final Assembly
-![engineering exploration 3D model](https://user-images.githubusercontent.com/96572236/158184708-9e741adb-22e9-44a8-9fb5-6004d2aff646.png)
+
+![engineering exploration 3D model](https://user-images.githubusercontent.com/96572236/158185082-5778fcb3-b17d-47d2-8e6a-b14bd39df0eb.png)
 
 
 
