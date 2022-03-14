@@ -34,6 +34,6 @@
 ## circuit drawing
 ![circuit drawing](https://user-images.githubusercontent.com/96572236/156795939-d9007d4d-9563-4394-83ce-a8be1b78d631.jpeg)
 
-
+### motor sizing
 
 
