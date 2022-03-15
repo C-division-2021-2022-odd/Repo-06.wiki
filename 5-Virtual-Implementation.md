@@ -19,7 +19,8 @@
 
 
 ## Final Assembly
-![final drawing jpeg 1](https://user-images.githubusercontent.com/96572236/158382634-40b4e1cf-2196-4fad-9ffc-be122cb3450e.png)
+
+![Screenshot (128)](https://user-images.githubusercontent.com/96572236/158383198-0b685d52-7503-4ebd-bf65-773ecab2a183.png)
 
 
 
