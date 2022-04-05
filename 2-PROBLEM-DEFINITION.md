@@ -32,8 +32,8 @@
 
 
 ### problem definition 
-Design a pail stacking machine and it should lift boxes and it should have backup battery generator and safety for use
-and it should be easily operatable and must be rust free and it must have high durability And able to dismantel and resemble it.and it should have a lock system.
+Design a stacking machine and it should stack cups and it should have backup battery generator and safety for use
+and it should be easily operatable and must be rust free and it must have high durability And able to dismantel and resemble it.
 
    
 
